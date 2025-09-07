@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>8e-html</title>
+        <style>
+            p {
+                font-family: Arial;
+                margin-top: 0px;
+                margin-bottom: 0px;
+            }
+            .ride-text {
+                font-weight: bold;
+                font-size: 34px;
+                margin-bottom: 35px;
+                margin-left: 40px;
+            }
+
+            .pickup-textbox,
+            .destination-textbox {
+                display: block;
+                margin-bottom: 10px;
+                padding-top: 12px;
+                padding-bottom: 12px;
+                padding-left: 16px;
+                padding-right: 16px;
+                width: 400px;
+                font-size: 16px;
+                border-radius: 8px;
+                border-style: solid;
+                border-width: 1px;
+                border-color: rgb(200, 200, 200);
+            }
+
+            .request-button {
+                background-color: rgb(0, 150, 136);
+                color: white;
+                border: none;
+                padding-top: 15px;
+                padding-bottom: 15px;
+                padding-left: 25px;
+                padding-right: 25px;
+                font-weight: bold;
+                font-size: 16px;
+                border-radius: 8px;
+                cursor: pointer;
+                margin-top: 35px;
+                margin-right: 20px;
+                margin-left: 40px;
+                
+            }
+
+            .schedule-button {
+                background-color: rgb(106, 67, 186);
+                color: white;
+                cursor: pointer;
+                border: none;
+                padding-top: 15px;
+                padding-bottom: 15px;
+                padding-left: 25px;
+                padding-right: 25px;
+                font-size: 16px;
+                border-radius: 8px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <p class="ride-text">
+            Request a ride now
+        </p>
+
+        <input class="pickup-textbox" type="text" placeholder="Enter pickup location">
+        <input class="destination-textbox" type="text" placeholder="Enter destination">
+        <button class="request-button">Request now</button>
+        <button class="schedule-button">Schedule for later</button>
+    </body>
+</html>
